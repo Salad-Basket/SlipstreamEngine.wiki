@@ -1,4 +1,6 @@
-# Tutorials
+# Getting Started Guide
+
+***
 
 ## Creating A Window
 Creating a window is quite easy. Simply Declare you're using the namespace: <br />
@@ -24,7 +26,9 @@ or
 ```c#
 window.WriteLine({string});
 ```
-The only difference is WriteLine() appends a line break character at the end of the inputted string, this can be done manually as well.
+The only difference is WriteLine() appends a line break character at the end of the inputted string, this can be done manually as well. <br />
+
+***
 
 ## Creating A Menu
 Creating a menu is just as easy as a window. The MainMenu class is located in the Menus namespace so we have to make sure were using that: <br />
