@@ -6,7 +6,7 @@
 Prompt is a class and therefore must be created:
 ```c#
 using SlipstreamEngine.Prompts;
-Prompt prompt = new Prompt({string text}, {List<string> answers});
+Prompt prompt = new Prompt({List<string> answers}, {string text});
 ```
 ## Methods
 | Method | Arguments | What it does |
